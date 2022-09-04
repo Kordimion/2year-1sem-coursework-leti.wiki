@@ -1,12 +1,10 @@
-# Basic game elements
-
-## General game rules
+# General game rules
 
 This section describes how a game should be designed. 
 
 Specific numbers define the meta, and it will be described later. (TODO)
 
-### Unit - playable character created in base
+## Unit - playable character created in base
 Unit classes:
 1. **Warrior:** 
 - close range fighter
@@ -28,15 +26,15 @@ Unit classes:
     1. miner - can occupy gold mines. By default you have one working in mine close to your base.
     2. farmer - Gives food to the city by growing crops on soil.
 
-### Game Field - rectangular field where units are placed.
+## Game Field - rectangular field where units are placed.
 
 
-### Landscape - type of empty tile of a field
+## Landscape - type of empty tile of a field
 1. grass - can be modified by farmer to create soil. Modification takes 2 turns
 2. soil - processed land by farmer for growing crops.
-3. rock - unfarmable. Can have mines on it. unit speed cut in half.
+3. rock - Can have mines on it. unit speed cut in half.
 
-### Neutral objects - items on tiles for units to interact with
+## Neutral objects - items on tiles for units to interact with
 1. Tower - can be placed/found on grass/rock landscapes. Friendly units can go inside. Some rangers can protect it (range +2 while inside, +3 for archer)
 2. Gold Mines - can be found on rock landscapes. Miners can produce gold while working here. 
 3. Pit - can be found on grass/soil landscapes. Rangers in pit have 1 range, others 0 range. moving out of pit takes 3 turns
@@ -49,11 +47,11 @@ Unit classes:
         - health
         - resources (food/gold)
 
-### Unit movement rules:
-- Units can move only horisontally/vertically. Diagonal movement is not allowed.
+## Unit movement rules:
+- Units can move only horizontally/vertically. Diagonal movement is not allowed.
 - 1 turn unit can move only X speed tiles. if speed is less than 1, unit can move out of this tile in 1/x speed turns.
 
-### User interaction rules:
+## User interaction rules:
 
 - Only 1 thing can be selected at a time
 - Selected thing is indicated by blinking of the selected item (character)
@@ -62,7 +60,7 @@ Unit classes:
 - you can iterate over inactive and active units using 2 different hotkeys
 - Every available action should be displayed on screen. No hotkey memorization!!!
 
-### EXTRA
+## EXTRA
 - Multiple players should be able to play the game
 - Turn order should be configurable in rules
 - Win condition should be configurable in rules (Relic acquisition / base destruction / money amount)
