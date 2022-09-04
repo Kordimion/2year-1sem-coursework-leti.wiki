@@ -3,7 +3,8 @@ Should be in their own pull request
 
 ### Features pull request 
 - should be reviewed and merged by someone else
-- should be in separate branch. 
+- pull request target must be main branch.
+- should be in separate branch: 
 Branch name : iss.*id*/*issue-name* (ex: iss.6.3/mouse-support)
 - commit name : "feat: issue #*id* - *issue name* (*optional adjustment*) 
 
@@ -11,6 +12,7 @@ Branch name : iss.*id*/*issue-name* (ex: iss.6.3/mouse-support)
 
 ### Bug fix pull request 
 - can be merged right away (if you have permission)
+- pull request target must be main branch.
 - commit name : "fix: issue #*id* - *issue name* (*optional adjustment*) 
 
   (ex: fix: bug #14 - mouse not working on linux) 
