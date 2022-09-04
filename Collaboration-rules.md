@@ -1,0 +1,16 @@
+## New features/bug fixes 
+Should be in their own pull request
+
+### Features pull request 
+- should be reviewed and merged by someone else
+- should be in separate branch. 
+Branch name : iss.*id*/*issue-name* (ex: iss.6.3/mouse-support)
+- commit name : "feat: issue #*id* - *issue name* (*optional adjustment*) 
+
+  (ex: feat: issue #6.3 - mouse support (forgot semicolon)) 
+
+### Bug fix pull request 
+- can be merged right away (if you have permission)
+- commit name : "fix: issue #*id* - *issue name* (*optional adjustment*) 
+
+  (ex: fix: bug #14 - mouse not working on linux) 
