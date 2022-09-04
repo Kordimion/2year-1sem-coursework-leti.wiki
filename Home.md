@@ -35,7 +35,7 @@ Unit classes:
 3. rock - Can have mines on it. unit speed cut in half.
 
 ## Neutral objects - items on tiles for units to interact with
-1. Tower - can be placed/found on grass/rock landscapes. Friendly units can go inside. Some rangers can protect it (range +2 while inside, +3 for archer)
+1. Tower - can be placed/found on grass/rock landscapes. Friendly units can go inside. Rangers can protect it while inside with increased range of attack. Enemies can break in if they deal enough damage to the door of the tower
 2. Gold Mines - can be found on rock landscapes. Miners can produce gold while working here. 
 3. Pit - can be found on grass/soil landscapes. Rangers in pit have 1 range, others 0 range. moving out of pit takes 3 turns
 4. Relic - a huge diamond, if brought to base - guarantees win. Should be carried by unit. Interacting with relic takes it
