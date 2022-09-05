@@ -1,8 +1,4 @@
-# Design patterns
-
-This lab is mostly about design patterns. 
-
-## Patterns:
+# Patterns:
 
 To get a good grade we must implement some of the patterns in our program.
 
@@ -24,7 +20,7 @@ To get a good grade we must implement some of the patterns in our program.
 15. State => for turn switching between players
 16. Singleton => for game class
 
-## Additional requirements:
+# Additional requirements:
 
 Patterns are not the only thing that determines our grade. to pass we must also create:
 
