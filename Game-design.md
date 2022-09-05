@@ -1,8 +1,6 @@
-# General game rules
-
 This section describes how a game should be designed. 
 
-Specific numbers define the meta, and it will be described later. (TODO)
+Specific numbers define the meta, and it is volatile by nature. However this document should be permanent.
 
 ## Unit - playable character created in base
 Unit classes:
