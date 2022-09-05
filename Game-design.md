@@ -1,6 +1,8 @@
 This section describes how a game should be designed. 
 
-Specific numbers define the meta, and it is volatile by nature. However this document should be permanent.
+Specific numbers define the meta, which is volatile. 
+
+This document should be permanent.
 
 ## Unit - playable character created in base
 Unit classes:
