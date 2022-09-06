@@ -31,7 +31,7 @@ Unit classes:
 
 ## Land - type of empty tile of a field
 1. grass - can be modified by farmer to create soil. Modification takes ~2 turns
-2. soil - processed land by farmer for growing crops. friendly unit speed cut in half. Enemy/neutral units make soil into grass
+2. soil - processed land by farmer for growing crops. friendly unit speed cut in half. Enemy/neutral units turn soil into grass
 3. forest - can be modified by farmer to create grass. Modification takes ~4 turns. Ranged units range cut in half.
 
 ## Neutral objects - items on tiles for units to interact with
