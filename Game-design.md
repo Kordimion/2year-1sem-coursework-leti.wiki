@@ -33,12 +33,11 @@ Unit classes:
 1. grass - can be modified by farmer to create soil. Modification takes ~2 turns
 2. soil - processed land by farmer for growing crops. friendly unit speed cut in half. Enemy/neutral units make soil into grass
 3. forest - can be modified by farmer to create grass. Modification takes ~4 turns. Ranged units range cut in half.
-4. rock - Can have mines on it. 
 
 ## Neutral objects - items on tiles for units to interact with
-1. Tower - can be placed/found on grass/rock landscapes. Friendly units can go inside. Rangers can protect it while inside with increased range of attack. Enemies can break in if they deal enough damage to the door of the tower
-2. Gold Mines - can be found on rock landscapes. Miners can produce gold while working here. 
-3. Pit - can be found on grass/soil landscapes. Rangers in pit have 1 range, others 0 range. moving out of pit takes 3 turns
+1. Tower - can be placed/found on grass/forest landscapes. Friendly units can go inside. Rangers can protect it while inside with increased range of attack. Enemies can break in if they deal enough damage to the door of the tower
+2. Gold Mines - can be found on grass/forest landscapes. Miners can produce gold while they work here. 
+3. Pit - can be found on grass/soil/forest landscapes. Rangers in pit have 1 range, melee units can attack only units in pit. moving out of pit takes 3 turns.
 4. Relic - a huge diamond, if brought to base - guarantees win. Should be carried by unit. Interacting with relic takes it
 
 5. Base - the most important neutral object. It is also a tower.
