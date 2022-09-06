@@ -31,8 +31,8 @@ Unit classes:
 
 ## Landscape - type of empty tile of a field
 1. grass - can be modified by farmer to create soil. Modification takes 2 turns
-2. soil - processed land by farmer for growing crops.
-3. rock - Can have mines on it. unit speed cut in half.
+2. soil - processed land by farmer for growing crops. unit speed cut in half.
+3. rock - Can have mines on it. rangers can't shoot through this landscape.
 
 ## Neutral objects - items on tiles for units to interact with
 1. Tower - can be placed/found on grass/rock landscapes. Friendly units can go inside. Rangers can protect it while inside with increased range of attack. Enemies can break in if they deal enough damage to the door of the tower
