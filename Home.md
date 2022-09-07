@@ -6,7 +6,7 @@ This project showcases design patterns and how they can be used in a program.
 
 This project is also an example of a simple CLI game written in C++.
 
-This project is also an example of flux pattern realization in C++
+This project is also an example of flux pattern usage in C++
 
 # Links
 
