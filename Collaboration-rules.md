@@ -1,6 +1,8 @@
 ## Conversations
 All text (code comments/issue conversations/etc) should be in English.
+
 Yes, even though all our team is Russian, we speak English here.
+
 That is done so that we can later put this project in a resume.
 
 ## New features/bug fixes 
