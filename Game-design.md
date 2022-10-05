@@ -37,11 +37,10 @@ Unit classes:
 ## Map objects - items on tiles for units to interact with
 1. Tower - can be placed/found on grass/forest landscapes. Friendly units can go inside. Rangers can protect it while inside with increased range of attack. Enemies can break in if they deal enough damage to the door of the tower
 2. Gold Mines - can be found on grass/forest landscapes. Miners can produce gold while they work here. 
-3. Pit - can be found on grass/soil/forest landscapes. Rangers in pit have 1 range, melee units can attack only units in pit. moving out of pit takes 3 turns.
-4. Relic - a huge diamond, if brought to base - guarantees win. Should be carried by unit. Interacting with relic takes it
-5. Stone Barricade - a non-passable, attackable object. If miner interacts with it, it is destroyed
+3. Relic - a huge diamond, if brought to base - guarantees win. Should be carried by unit. Interacting with relic takes it
+4. Stone Barricade - a non-passable, attackable object. If miner interacts with it, it is destroyed
 
-6. Base - the most important neutral object. It is also a tower.
+5. Base - the most important neutral object. It is also a tower.
     - Base can create units for gold if you have enough food. 1 unit created in 2 turns.
     - If you have not enough food for your units, you will lose them over time until you have enough food.
     - has stats:
