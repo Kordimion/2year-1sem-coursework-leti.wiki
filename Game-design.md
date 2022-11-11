@@ -24,15 +24,14 @@ Unit classes:
 - can do extra stuff
 - has these types
     1. miner - can occupy gold mines. By default you have one working in mine close to your base.
-    2. farmer - Gives food to the city by growing crops on soil.
+    2. farmer - Gives food to the city by growing crops on farms. Can build farms himself on grass.
 
 ## Game Field - rectangular field where units are placed.
 
-
 ## Land - type of empty tile of a field
 1. grass - can be modified by farmer to create soil. Modification takes ~2 turns
-2. soil - processed land by farmer for growing crops. friendly unit speed cut in half. Enemy/neutral units turn soil into grass
-3. forest - can be modified by farmer to create grass. Modification takes ~4 turns. Ranged units range cut in half.
+2. forest - can be modified by farmer to create grass. Modification takes ~4 turns. Ranged units range cut in half.
+3. water - unwalkable, unprocessable tile.
 
 ## Map objects - items on tiles for units to interact with
 1. Tower - can be placed/found on grass/forest landscapes. Friendly units can go inside. Rangers can protect it while inside with increased range of attack. Enemies can break in if they deal enough damage to the door of the tower
